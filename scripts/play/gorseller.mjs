@@ -54,9 +54,10 @@ function examDocument() {
 }
 
 const DEVICES = {
-  telefon: { viewport: { width: 360, height: 720 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true },
-  tablet7: { viewport: { width: 600, height: 960 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
-  tablet10: { viewport: { width: 1280, height: 800 }, deviceScaleFactor: 2, isMobile: false, hasTouch: true },
+  // Play wants 9:16 or 16:9: 1080×1920, 1080×1920 and 2560×1440.
+  telefon: { viewport: { width: 360, height: 640 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true },
+  tablet7: { viewport: { width: 540, height: 960 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
+  tablet10: { viewport: { width: 1280, height: 720 }, deviceScaleFactor: 2, isMobile: false, hasTouch: true },
 }
 
 const server = await preview({ root, preview: { host: '127.0.0.1', port: 4179, strictPort: true } })
