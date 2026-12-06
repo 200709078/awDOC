@@ -576,7 +576,7 @@ Bütün aşamalar (1–6) bitti; sürüm ve yayın kullanıcı isteğiyle aynı 
 - madematik.com Projelerim'de awDOC sayfası yok; eklenmesi kullanıcıya soruldu.
 
 
-## `.txt` dosyalarını açma (2026-12-06, kullanıcı sorusu: "awDOC txt de açsa nasıl olur?"; öneri, uygulanmadı)
+## `.txt` dosyalarını açma (2026-12-06, kullanıcı sorusu: "awDOC txt de açsa nasıl olur?"; yalnız not — kullanıcı: "not alalım ama uygulamayalım henüz")
 
 Bugün: Aç menüsü `.txt`'yi her yerde açar (web, masaüstü, Android); her satır bir paragraf olur, okuma yalnız UTF-8.
 Kaydet `.txt`'nin üzerine yazmaz, `.awd` olarak yer sorar; Farklı Kaydet `.txt` yazar. Sistemin "Birlikte aç"
