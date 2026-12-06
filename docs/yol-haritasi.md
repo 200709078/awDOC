@@ -575,3 +575,25 @@ Bütün aşamalar (1–6) bitti; sürüm ve yayın kullanıcı isteğiyle aynı 
   oluşturmak, imzayı "awPDF ile aynı anahtar" yapmak ve kapalı teste yüklemek kullanıcıda (`docs/play/magaza.md`).
 - madematik.com Projelerim'de awDOC sayfası yok; eklenmesi kullanıcıya soruldu.
 
+
+## `.txt` dosyalarını açma (2026-12-06, kullanıcı sorusu: "awDOC txt de açsa nasıl olur?"; öneri, uygulanmadı)
+
+Bugün: Aç menüsü `.txt`'yi her yerde açar (web, masaüstü, Android); her satır bir paragraf olur, okuma yalnız UTF-8.
+Kaydet `.txt`'nin üzerine yazmaz, `.awd` olarak yer sorar; Farklı Kaydet `.txt` yazar. Sistemin "Birlikte aç"
+listesinde awDOC `.txt` için çıkmaz: masaüstünde yalnız `.awd` ilişkilendirilmiş, Android'de `.awd`, `.docx`, `.odt`.
+
+Öneri (Claude):
+
+1. **"Birlikte aç" listesine girsin, varsayılanı çalmasın.** Linux paketinde `.desktop` dosyasının `MimeType`'ına
+   `text/plain` (Pardus'ta dosya yöneticisinin "Birlikte aç" listesinde çıkar; varsayılan metin düzenleyici değişmez).
+   Android'de VIEW intent filtresine `text/plain` (sistem "Bir kez / Her zaman" diye sorar). Windows'ta ilişkilendirme
+   yok: electron-builder'ın NSIS ilişkilendirmesi `.txt`'nin varsayılanını Not Defteri'nden alır. `.docx`/`.odt`
+   için de aynı yol düşünülebilir (Word/LibreOffice'in yerini almadan).
+2. **Türkçe karakterler:** eski Not Defteri dosyaları ANSI (Windows-1254) ya da UTF-16 olabilir; bugün ş, ğ, ı, İ bozuk
+   çıkar. Önce BOM (UTF-8, UTF-16 LE/BE), sonra geçerli UTF-8, olmazsa Windows-1254 ile okunsun. Kaydederken UTF-8; satır
+   sonu dosyadaki gibi (CRLF ise CRLF).
+3. **Not Defteri gibi kaydetme:** belge yalnız düz paragraflardan oluşuyorsa Kaydet `.txt`'nin üzerine yazsın. Biçim
+   (kalın, başlık, tablo, resim, soru…) eklendiyse sorsun: "awDOC belgesi olarak kaydet" (önerilen) ya da "yine de
+   .txt'ye yaz (biçimler kaybolur)".
+4. **Büyük dosyalar:** çok satırlı bir günlük dosyası on binlerce paragraf olur, sayfa görünümü yavaşlar; birkaç MB'tan
+   büyük `.txt` için uyarı (ya da sürekli görünümde açma).
