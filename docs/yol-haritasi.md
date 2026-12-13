@@ -121,10 +121,8 @@ Kullanıcı "başla" dedi (2026-11-17). Yapılanlar:
   - Telefonda (deneme sürümü, 2026-11-17): Türkçe klavye ve önerileri, Yazı ▾ açıkken klavyenin açık kalması,
     sistemin kaydetme ekranı, ikinci Kaydet'in aynı dosyaya yazması, açma, geri düğmesi.
   - Gerçek tahtada ve Windows'ta henüz denenmedi.
-- **Bekleyenler:**
-  - madematik.com'da awDOC sayfası (Hakkında'daki indirme bağlantısı `projelerim/awdoc` oraya gider).
-  - İlk sürüm (etiket) ve Play kaydı.
-  - Bunların hepsi kullanıcıya sorulacak.
+- **Bekleyenler (hepsi yapıldı):** sürüm 0.1.0
+  (2026-11-18), madematik.com/projelerim/awdoc (2026-11-19), Play kapalı testi (2026-11-19).
 
 ## 2. aşama: çekirdek düzenleyici (2026-11-17'de başladı)
 
@@ -373,9 +371,9 @@ Alt adımlar (öneri, 2. aşamadaki gibi her biri ayrı commit):
         yok). awPDF'in bölge penceresindeki Paylaş, galeri ve kamera uygulamasının paylaşımı awDOC'u gösterir;
         resim belgede imlecin yerine girer. Adı uzantısız gelen resim türünden uzantı alır. Derleniyor; telefonda
         denenmedi (telefon bağlı değildi).
-   c. **drAW2D / drAW3D'den "Görüntüyü kopyala": yazıldı, o projelerde commit onayı bekliyor (2026-11-17).**
+   c. **drAW2D / drAW3D'den "Görüntüyü kopyala": yayında (drAW2D 0.1.9, drAW3D 0.1.7; 2026-11-18).**
       İki uygulamanın Dosya ▾ menüsüne eklendi. Görüntü panoya gider, awDOC'a Ctrl+V ile yapıştırılır
-      (drAW2D → awDOC uçtan uca denendi). drAW2D ve drAW3D'de commit/push kullanıcıya sorulur.
+      (drAW2D → awDOC uçtan uca denendi).
    d. Telefonda kamera: Android'de kameranın "Paylaş"ı (b) ile awDOC'a resim gönderiyor; uygulama içinden
       doğrudan kamera açmak sonraya.
 7. **A/B kitapçığı: uygulandı (2026-11-17).** Sınav ▾ → Cevaplar → "B kitapçığı…".
@@ -570,10 +568,12 @@ Bütün aşamalar (1–6) bitti; sürüm ve yayın kullanıcı isteğiyle aynı 
 - GitHub sürümü v0.1.0 (apk, deb, AppImage, exe; iş akışı elle başlatıldı, etiketi iş akışı açtı; ilk koşuda Linux
   testlerinde kırpma testi bir kez kırıldı, yerelde 40/40 geçiyordu, ikinci koşu geçti).
 - Web: madematik.com/awDOC (0.1.0), gizlilik sayfası güncel (kamera, yazar adı, veri dosyaları, .doc).
-- Google Play: uygulama henüz Play'de yok. Hazır olanlar: imzalı AAB (`play-Android`, imza 84:F7:8D:F0… denetlendi),
-  mağaza metinleri ve görseller `docs/play/` (kopyası `~/Belgeler/Play/awDOC/`), sürüm notu. Play Console'da uygulamayı
-  oluşturmak, imzayı "awPDF ile aynı anahtar" yapmak ve kapalı teste yüklemek kullanıcıda (`docs/play/magaza.md`).
-- madematik.com Projelerim'de awDOC sayfası yok; eklenmesi kullanıcıya soruldu.
+- Google Play: uygulama 2026-11-19'da oluşturuldu (paket `com.madematik.awdoc`, imza awPDF ile aynı anahtar,
+  84:F7:8D:F0…). Mağaza metinleri ve görseller `docs/play/` (kopyası `~/Belgeler/Play/awDOC/`). Kapalı test – Alpha:
+  100 (0.1.0), Türkiye, testçi listesi awTesters; aynı gün incelemeden geçti.
+- **Üretim erişimi reddedildi (2026-12-05):** Play "daha fazla test gerekiyor" dedi. İnceleme tarihinden sonra en az 12
+  testçiyle 14 gün daha kapalı test, sonra Kontrol panelinden yeniden başvuru (en erken ~2026-12-19).
+- madematik.com Projelerim'de awDOC sayfası yayında (`projelerim/awdoc`, 2026-11-19; kullanıcı SQL'i yükledi).
 
 
 ## `.txt` dosyalarını açma (2026-12-06, kullanıcı sorusu: "awDOC txt de açsa nasıl olur?"; yalnız not — kullanıcı: "not alalım ama uygulamayalım henüz")
