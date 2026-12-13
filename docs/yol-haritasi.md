@@ -597,3 +597,9 @@ listesinde awDOC `.txt` için çıkmaz: masaüstünde yalnız `.awd` ilişkilend
    .txt'ye yaz (biçimler kaybolur)".
 4. **Büyük dosyalar:** çok satırlı bir günlük dosyası on binlerce paragraf olur, sayfa görünümü yavaşlar; birkaç MB'tan
    büyük `.txt` için uyarı (ya da sürekli görünümde açma).
+
+**Eşitleme (2026-12-13, kullanıcı isteği; sonraki sürümlerde yayınlanır):** Beş uygulamada (awCELL, drAW2D, drAW3D, awDOC,
+awPDF) ☰ düğmesinin adı aynı: kapalıyken **"Menüyü Aç"**, açıkken **"Menüyü Kapat"** (ipucu ve ekran okuyucu; önce awCELL
+"Menüyü aç/kapat", drAW2D, drAW3D ve awPDF "Diğer Araçlar" diyordu). Araç çubuğu ve menü düğmelerinin üstüne gelince
+grileşmesi yalnız fareyle olur (`@media (hover: hover)`): dokunmatikte dokunulan düğme gri kalıyordu. drAW'da ☰ hâlâ
+"Diğer Araçlar" (kullanıcı drAW'ı bu eşitlemenin dışında tuttu).

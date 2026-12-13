@@ -117,8 +117,11 @@ body {
 	padding: 0 6px 0 8px;
 }
 
-.toolbar__button:hover:not(:disabled) {
-	background: var(--surface-muted);
+/* Only where a pointer hovers: on a touch screen the grey stayed after a tap (the family's toolbars, 2026-12-13). */
+@media (hover: hover) {
+	.toolbar__button:hover:not(:disabled) {
+		background: var(--surface-muted);
+	}
 }
 
 /* Hover included: on a touch screen it stays on after the tap. */
