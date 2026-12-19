@@ -603,3 +603,11 @@ awPDF) ☰ düğmesinin adı aynı: kapalıyken **"Menüyü Aç"**, açıkken **
 "Menüyü aç/kapat", drAW2D, drAW3D ve awPDF "Diğer Araçlar" diyordu). Araç çubuğu ve menü düğmelerinin üstüne gelince
 grileşmesi yalnız fareyle olur (`@media (hover: hover)`): dokunmatikte dokunulan düğme gri kalıyordu. drAW'da ☰ hâlâ
 "Diğer Araçlar" (kullanıcı drAW'ı bu eşitlemenin dışında tuttu).
+
+## Yayın 0.1.1 (2026-12-19, kullanıcı isteği: "önce 0.1.1'i kapalı teste çıkar, sonra başvur")
+
+- İçerik: dokunmatik ekranda dokunulan araç çubuğu düğmesi gri kalmıyor (`:hover` yalnız `@media (hover: hover)`).
+- GitHub sürümü v0.1.1 (iş akışı elle başlatıldı, etiketi iş akışı açtı). AAB imzası 84:F7:8D:F0… denetlendi.
+- Play: Kapalı test – Alpha'ya 101 (0.1.1) yüklendi ve 2026-12-19'da incelemeye gönderildi. İnceleme geçince üretim
+  erişimine yeniden başvurulacak (ilk başvuru 2026-12-05'te "daha fazla test gerekiyor" diye reddedildi; 14 günlük ek
+  test 2026-12-19'da doldu). Web (madematik.com/awDOC) henüz 0.1.0; deploy kullanıcıya sorulur.
