@@ -610,4 +610,6 @@ grileşmesi yalnız fareyle olur (`@media (hover: hover)`): dokunmatikte dokunul
 - GitHub sürümü v0.1.1 (iş akışı elle başlatıldı, etiketi iş akışı açtı). AAB imzası 84:F7:8D:F0… denetlendi.
 - Play: Kapalı test – Alpha'ya 101 (0.1.1) yüklendi ve 2026-12-19'da incelemeye gönderildi. İnceleme geçince üretim
   erişimine yeniden başvurulacak (ilk başvuru 2026-12-05'te "daha fazla test gerekiyor" diye reddedildi; 14 günlük ek
-  test 2026-12-19'da doldu). Web (madematik.com/awDOC) henüz 0.1.0; deploy kullanıcıya sorulur.
+  test 2026-12-19'da doldu). 0.1.1 aynı gün 21:38'de incelemeden geçti; üretim erişimine ikinci başvuru 2026-12-19
+  21:42'de gönderildi (yanıt e-postayla, genellikle ≤7 gün). Web (madematik.com/awDOC) 0.1.1'e çıkarıldı ve
+  Projelerim'deki indirme kayıtları 0.1.1 oldu (2026-12-19, kullanıcı SQL'i yükledi).
