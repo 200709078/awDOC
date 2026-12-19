@@ -72,6 +72,12 @@ awDOC ücretsizdir. Öneri ve sorunlar için: destek@madematik.com
 
 Play Console'da sürüm oluşturulurken `<tr-TR>` ile `</tr-TR>` arasına yazılır. En yenisi üstte.
 
+### 0.1.1
+
+<!-- not-0.1.1 -->
+Dokunmatik ekranlarda (telefon, tablet, akıllı tahta) dokunulan araç çubuğu düğmesinin gri kalması düzeltildi; vurgu artık yalnız fareyle gelir.
+<!-- /not-0.1.1 -->
+
 ### 0.1.0
 
 <!-- not-0.1.0 -->
