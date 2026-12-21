@@ -613,3 +613,6 @@ grileşmesi yalnız fareyle olur (`@media (hover: hover)`): dokunmatikte dokunul
   test 2026-12-19'da doldu). 0.1.1 aynı gün 21:38'de incelemeden geçti; üretim erişimine ikinci başvuru 2026-12-19
   21:42'de gönderildi (yanıt e-postayla, genellikle ≤7 gün). Web (madematik.com/awDOC) 0.1.1'e çıkarıldı ve
   Projelerim'deki indirme kayıtları 0.1.1 oldu (2026-12-19, kullanıcı SQL'i yükledi).
+- **Üretim (2026-12-21):** üretim erişimi onaylandı. Kullanıcı: "awDOC testleri bitmiş. onu da üretime alalım." Üretime
+  101 (0.1.1) kitaplıktan eklendi, %100; ülkeler: tümü (178, 2026-11-17 kararı); not 0.1.0'ın tanıtım notu (ilk üretim
+  sürümü). 2026-12-21'de incelemeye gönderildi (Claude, telefondaki Chrome'dan; inceleme genellikle ≤7 gün).
