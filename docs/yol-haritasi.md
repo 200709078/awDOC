@@ -3,6 +3,20 @@
 Kelime işlemci (Microsoft Word / Google Dokümanlar tarzı). Kullanıcının istekleri ve öneriler tarihiyle buraya
 yazılır; kullanıcı açıkça istemeden uygulanmaz. Kullanıcı 2026-11-17'de "başla" dedi; 1. aşama (iskelet) aynı gün bitti.
 
+## Play Console önerileri (2026-12-29, üretim sürüm kontrol panelinden; öneri, kodlanmadı)
+
+Kullanıcı: "diğer uygulamalarda da buna benzer öneriler varsa dikkate alalım gerekli olanları". Yayını
+engellemiyorlar; kullanıcı istemeden uygulanmaz. Kilitlenme ve ANR yok.
+- **Kenardan kenara ekran (Android 15, SDK 35+):** Play `EdgeToEdge.enable()` çağırmayan her uygulamaya bu uyarıyı
+  veriyor. Uygulama Capacitor 8 (hedef SDK 36); Capacitor'ın SystemBars'ı içeriği sistem çubuklarının dışında
+  tutuyor, telefonda çubuk altında kalan içerik görülmedi. Değerlendirme: şimdilik gerekli değil; Android 15+ bir
+  cihazda (çentikli, gezinme çubuklu) bir kez bakılmalı.
+- **R8 (minify) kapalı:** isteğe bağlı; paketin çoğu web dosyası olduğundan kazanç küçük, Capacitor eklentileri için
+  keep kuralları ve cihazda deneme gerekir. Değerlendirme: gerekli değil.
+- **Kaldırılmış API:** `AwDocNativePlugin.applySystemBars` `Window.setStatusBarColor` / `setNavigationBarColor`
+  kullanıyor (awPDF'teki gibi); Android 15+'ta etkisiz, eskilerde çalışır. Kenardan kenara düzene geçilirse yerine
+  çubukların arkasına renk çizilir. Değerlendirme: düşük öncelik.
+
 ## Debian paketi ve lintian (2026-12-28, kullanıcı isteği: drAW'daki düzeltmeler drAW2D, drAW3D, awPDF, awDOC ve awCELL'e de)
 
 drAW'da yapılanın aynısı (Pardus Yazılım Merkezi başvurusu hazırlığı; bkz. drAW `docs/yol-haritasi.md`).
