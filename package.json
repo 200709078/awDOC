@@ -49,9 +49,11 @@
     "files": [
       "dist/**/*",
       "dist-electron/**/*",
-      "package.json"
+      "package.json",
+      "!node_modules/@capacitor/**"
     ],
     "asar": true,
+    "afterPack": "scripts/after-pack-linux.cjs",
     "fileAssociations": [
       {
         "ext": "awd",
@@ -78,7 +80,24 @@
       }
     },
     "deb": {
-      "packageCategory": "education"
+      "packageCategory": "education",
+      "depends": [
+        "libgtk-3-0",
+        "libnotify4",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "xdg-utils",
+        "libatspi2.0-0",
+        "libuuid1",
+        "libsecret-1-0",
+        "libc6"
+      ],
+      "fpm": [
+        "--description",
+        "Kelime işlemci uygulaması\nawDOC, bilgisayarda, tablette, telefonda ve sınıftaki akıllı tahtada\nkullanılmak için tasarlanmış bir kelime işlemcidir; öğretmenler için sınav ve\nçalışma kâğıdı hazırlamayı kolaylaştıran araçları vardır.\n\nSınav kâğıdı şablonu, numaralı ve puanlı soru blokları, cevap anahtarı,\nB kitapçığı, soru bankası, formül düzenleyici, adres-mektup; A4 sayfa\ngörünümü, üst ve alt bilgi, tablolar, resimler, içindekiler, dipnot, yorumlar\nve değişiklikleri izleme. .docx ve .odt dosyalarını açar ve kaydeder, PDF\nolarak kaydeder.\n\nReklam yoktur, hesap istemez, hiçbir veri toplamaz. Android sürümü Google\nPlay'de, web sürümü madematik.com/awDOC adresinde yayındadır.",
+        "build/linux/copyright=/usr/share/doc/awdoc/copyright"
+      ]
     },
     "win": {
       "target": "nsis",

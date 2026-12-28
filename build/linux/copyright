@@ -1,0 +1,37 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: awDOC
+Upstream-Contact: Adem VAROL <ademvarol@madematik.com>
+Source: https://github.com/200709078/awDOC
+
+Files: *
+Copyright: 2026 mADEMatik
+License: Expat
+
+Files: opt/awDOC/awdoc opt/awDOC/*.so* opt/awDOC/*.pak opt/awDOC/*.bin
+ opt/awDOC/*.dat opt/awDOC/*.json opt/awDOC/chrome-sandbox
+ opt/awDOC/chrome_crashpad_handler opt/awDOC/locales/*
+Copyright: GitHub Inc., OpenJS Foundation and Electron contributors
+ The Chromium Authors and others
+Comment: Electron çalışma ortamı. Electron MIT lisanslıdır
+ (/opt/awDOC/LICENSE.electron.txt); içindeki Chromium ve onun kullandığı
+ kitaplıkların lisansları /opt/awDOC/LICENSES.chromium.html dosyasındadır.
+License: Expat
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in all
+ copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
