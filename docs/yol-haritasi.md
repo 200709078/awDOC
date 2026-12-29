@@ -648,3 +648,19 @@ grileşmesi yalnız fareyle olur (`@media (hover: hover)`): dokunmatikte dokunul
   101 (0.1.1) kitaplıktan eklendi, %100; ülkeler: tümü (178, 2026-11-17 kararı); not 0.1.0'ın tanıtım notu (ilk üretim
   sürümü). 2026-12-21'de incelemeye gönderildi (Claude, telefondaki Chrome'dan) ve aynı gün yayına girdi: üretimde
   101 (0.1.1), 178 ülke.
+
+## Pardus Yazılım Merkezi başvurusu (2026-12-29)
+
+Kullanıcı: "evet hazırla, sürümleri de çıkar. her yerde de yayınla. her birinin pardusa gönderme mesajlarını da hazırla
+göreyim. benden onay almadan pardusa gönderme." drAW'ın başvurusu 2026-12-29'da webden gönderildi (ayrıntılar drAW'ın
+yol haritasında); bu uygulamanınki hazır, **kullanıcı onayı olmadan gönderilmez.**
+
+- README: indirme bağlantıları (Google Play, web dahil) ve "Pardus'ta kurulum ve kaldırma" bölümü eklendi.
+- Paket: awDOC 0.1.2 çıktı (GitHub, web, USB, Play incelemede, Projelerim SQL'i). GitHub deb'inde izinler 0755/0644, Türkçe açıklama, telif dosyası var; lintian'da yalnız
+  `dir-or-file-in-opt` ve `embedded-library` kaldı (kullanıcı kararıyla kalıyor).
+- Kaldırma denemesi (bu bilgisayarda): `apt remove awdoc` ve `apt purge awdoc` programı, komutu ve menü kaydını siler;
+  `~/.config/awDOC` yerinde kalır; son sürüm temiz kuruldu, yazılabilir dosya yok, `.desktop` geçerli.
+- Öneri formu (apps.pardus.org.tr/suggestapp, webden): Uygulama Adı awDOC; Web Sitesi madematik.com; Adınız Adem VAROL;
+  E-Posta ademvarol@madematik.com (telefon formda yok, yazılmaz). "Neden" taslağı (435 karakter, sınır 500;
+  drAW'ın onaylanan metniyle aynı kalıpta, kullanıcıya gösterilecek):
+  "awDOC, ücretsiz ve açık kaynaklı (MIT) bir kelime işlemcidir; Word (.docx) ve LibreOffice (.odt) dosyalarını açıp kaydetme, tablo, resim ve formül ekleme, soru bloğu ve sınav kâğıdı şablonu, iki sütunlu sayfa ve PDF olarak kaydetme gibi özellikler sunar. Reklam ve veri toplama yoktur. Android sürümü Google Play'de, web sürümü madematik.com/awDOC adresinde yayınlanmıştır. Kaynak kodu ve deb paketi: https://github.com/200709078/awDOC"

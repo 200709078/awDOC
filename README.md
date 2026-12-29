@@ -28,7 +28,7 @@ sudo apt remove awdoc                      # kaldırır
 sudo apt purge awdoc                       # kaldırır, paket ayarlarıyla birlikte
 ```
 
-Paketin adı ve komutu `awdoc`; uygulama menüde **Ofis** altında çıkar. Program `/opt/awDOC`
+Paketin adı ve komutu `awdoc`; uygulama menüde **Ofis** ve **Eğitim** altında çıkar. Program `/opt/awDOC`
 klasörüne kurulur. Yeni sürüm, eskisinin üstüne aynı komutla kurulur.
 
 Ayarlar ve uygulamanın kendi kayıtları (son açılan dosyalar gibi) her kullanıcının `~/.config/awDOC`

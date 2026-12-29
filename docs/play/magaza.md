@@ -72,6 +72,12 @@ awDOC ücretsizdir. Öneri ve sorunlar için: destek@madematik.com
 
 Play Console'da sürüm oluşturulurken `<tr-TR>` ile `</tr-TR>` arasına yazılır. En yenisi üstte.
 
+### 0.1.2
+
+<!-- not-0.1.2 -->
+Bilgisayar sürümünün Linux (Pardus) kurulum paketi Debian kurallarına uyduruldu, uygulama dosyalarının izinleri düzeltildi. Telefonda görünen bir değişiklik yok.
+<!-- /not-0.1.2 -->
+
 ### 0.1.1
 
 <!-- not-0.1.1 -->
