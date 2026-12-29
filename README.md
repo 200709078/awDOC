@@ -8,6 +8,32 @@ yanı öğretmenler için sınav ve çalışma kâğıdı araçları (formül, s
 > Durum: planlanan altı aşamanın hepsi bitti (2026-11-18). Web sürümü madematik.com/awDOC/'da; paketler GitHub
 > Releases'te. Plan ve kararlar: [docs/yol-haritasi.md](docs/yol-haritasi.md).
 
+## İndir
+
+Uygulamanın son sürümü (bağlantılar her zaman en yeni sürümü indirir):
+
+- **Linux DEB (Pardus, Debian, Ubuntu):** [awDOC-linux-amd64.deb](https://github.com/200709078/awDOC/releases/latest/download/awDOC-linux-amd64.deb)
+- **Linux AppImage:** [awDOC-linux-x86_64.AppImage](https://github.com/200709078/awDOC/releases/latest/download/awDOC-linux-x86_64.AppImage)
+- **Windows 10/11 (64-bit):** [awDOC-win-x64.exe](https://github.com/200709078/awDOC/releases/latest/download/awDOC-win-x64.exe)
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=com.madematik.awdoc) ya da [awDOC-android.apk](https://github.com/200709078/awDOC/releases/latest/download/awDOC-android.apk)
+- **Web:** [madematik.com/awDOC](https://madematik.com/awDOC/) (kurulum gerektirmez)
+
+Bütün sürümler, sürüm notları ve SHA-256 değerleri: [Releases](https://github.com/200709078/awDOC/releases).
+
+## Pardus'ta kurulum ve kaldırma
+
+```bash
+sudo apt install ./awDOC-linux-amd64.deb   # kurar; bağımlılıkları depodan tamamlar
+sudo apt remove awdoc                      # kaldırır
+sudo apt purge awdoc                       # kaldırır, paket ayarlarıyla birlikte
+```
+
+Paketin adı ve komutu `awdoc`; uygulama menüde **Ofis** altında çıkar. Program `/opt/awDOC`
+klasörüne kurulur. Yeni sürüm, eskisinin üstüne aynı komutla kurulur.
+
+Ayarlar ve uygulamanın kendi kayıtları (son açılan dosyalar gibi) her kullanıcının `~/.config/awDOC`
+klasöründe tutulur; paketi kaldırmak bunları silmez. Kaydettiğiniz belgeler (`.awd`, `.docx`…) kaydettiğiniz yerde kalır.
+
 ## Neler var
 
 - **Sayfa görünümü:** A4 kâğıtlar, sayfa sınırında satır satır bölünme; sürekli görünüm de var. Dikey / yatay
